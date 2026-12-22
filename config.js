@@ -51,6 +51,17 @@ window.PORTFOLIO = {
   ],
   projects: [
     {
+      id: "jarvis",
+      name: "Jarvis v1",
+      kicker: "THE COMEBACK · OPEN SOURCE",
+      summary: "15 attempts, 3 wins, a few crashed systems — and finally a small offline assistant that actually works. Notes, reminders, timers, quick info and study flashcards. No cloud, no API keys, no drama.",
+      highlights: ["Notes: save, search, delete", "Reminders with --in / --at", "Countdown timer + bell", "Study flashcards & quiz"],
+      tech: ["Python 3", "stdlib only", "local JSON", "CLI"],
+      url: "https://github.com/krishnarajyagru27-creator/jarvis-v1",
+      screenshot: "assets/jarvis-demo.png",
+      alt: "Jarvis v1 interactive offline assistant demo"
+    },
+    {
       id: "guard",
       name: "Linux Safety Guard",
       kicker: "FLAGSHIP · OPEN SOURCE",
@@ -77,6 +88,7 @@ window.PORTFOLIO = {
     { date: "ONGOING", title: "Jarvis: 15 attempts, 3 wins", text: "Built a Jarvis-style voice assistant from scratch 15 times. Three versions actually passed — and a few crashed the whole system. Right now I'm stuck on purpose: I won't ship a cheap demo. I want a genuinely good system." },
     { date: "2026", title: "Linux Safety Guard v1.0.0", text: "Shipped a full security checkup, auto-fix, active defense and incident response kit with CI, tests, releases and visual docs." },
     { date: "2026", title: "Plain-English redesign", text: "Rewrote every report so beginners immediately understand the problem and the next step — no jargon walls." },
-    { date: "2026", title: "genpass", text: "Built a secure, dependency-free password & passphrase CLI and published it on GitHub." }
+    { date: "2026", title: "genpass", text: "Built a secure, dependency-free password & passphrase CLI and published it on GitHub." },
+    { date: "2026", title: "Jarvis v1 shipped", text: "After 15 attempts and 3 passes that crashed, finally shipped a small offline assistant that handles notes, reminders, timers, quick info and study flashcards." }
   ]
 };

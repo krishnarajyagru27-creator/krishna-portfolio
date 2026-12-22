@@ -84,7 +84,7 @@
     } else if(c==='projects'||c==='ls'){
       L('PROJECTS/','accent');
       C.projects.forEach(p=>L(`  ▸ ${p.name} — ${p.kicker}  →  ${p.url}`));
-      L('Type "open guard" or "open genpass" to jump to the repo.','muted');
+      L('Type "open guard", "open genpass" or "open jarvis" to jump to a repo.','muted');
     } else if(c==='skills'){
       L('STACK/','accent');
       C.skills.forEach(s=>L(`  ${s.name.padEnd(30,' ')} [${'█'.repeat(Math.round(s.level/10))}${'░'.repeat(10-Math.round(s.level/10))}] ${s.level}%`));
@@ -136,9 +136,11 @@
     } else if(c==='theme'||c.startsWith('theme ')){
       const want=c.split(' ')[1]; cycleTheme(want);
     } else if(c==='open guard'||c==='open linux safety guard'){
-      window.open(C.projects[0].url,'_blank','noopener'); L('Opening Linux Safety Guard...','accent');
+      const g=C.projects.find(x=>x.id==='guard'); window.open(g.url,'_blank','noopener'); L('Opening Linux Safety Guard...','accent');
     } else if(c==='open genpass'){
-      window.open(C.projects[1].url,'_blank','noopener'); L('Opening genpass...','accent');
+      const gp=C.projects.find(x=>x.id==='genpass'); window.open(gp.url,'_blank','noopener'); L('Opening genpass...','accent');
+    } else if(c==='open jarvis'){
+      const j=C.projects.find(x=>x.id==='jarvis'); window.open(j.url,'_blank','noopener'); L('Opening Jarvis v1...','accent');
     } else if(c==='clear'){
       $('#termOut').innerHTML='';
     } else if(c==='sudo hire me'){
