@@ -119,6 +119,8 @@
       C.interests.forEach(i=>L(`  ${i.icon}  ${i.name} — ${i.note}`));
     } else if(c==='ironman'||c==='iron man'||c==='stark'){
       L('   ▸ ▶ NOW WATCHING: Iron Man','accent');
+      L('   ▸ ⚡ THE GOAT: Tony Stark','accent');
+      L('   '+C.idol,'muted');
       L('   "I am Iron Man." — also the energy behind this build.','muted');
     } else if(c==='contact'||c==='email'){
       L('Direct channel: '+C.email,'accent');
