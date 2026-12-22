@@ -1,0 +1,74 @@
+window.PORTFOLIO = {
+  name: "Krishna",
+  handle: "krishnarajyagru27-creator",
+  role: "Linux Security Builder & Open-Source Creator",
+  tagline: "I build calm, understandable tools that make Linux safer for real people.",
+  location: "Pune, India · Nowrosjee Wadia College · Arch Linux",
+  age: 18,
+  college: "Nowrosjee Wadia College, Pune",
+  course: "FY BSc IT",
+  distro: "Arch Linux",
+  email: "krishnarajyaguru27@gmail.com",
+  github: "https://github.com/krishnarajyagru27-creator",
+  status: "BUILDING IN PUBLIC",
+  vibe: "Gamer · Coder · LARPer · Curious about everything (even the useless stuff) · would rather build than read notes",
+  studyMood: "Not a big fan of reading or studying — I learn by breaking, building & figuring things out",
+  interests: [
+    { icon: "🎮", name: "Gaming", note: "far too many hours, zero regrets" },
+    { icon: "⌨️", name: "Coding", note: "tools I actually want to use" },
+    { icon: "⚔️", name: "LARPing", note: "yes, really. ask me about it" },
+    { icon: "🔍", name: "Random rabbit holes", note: "curious about literally everything, even what's not worth it" },
+    { icon: "📖", name: "Not reading / studying", note: "give me a terminal over a textbook any day — I learn by building" }
+  ],
+  about: [
+    "I'm Krishna, 18 — a First Year BSc IT student at Nowrosjee Wadia College, Pune, and an Arch Linux user.",
+    "Honestly? I don't like reading or studying much. I learn by doing — breaking things, fixing them, and building tools I actually need.",
+    "My work turns messy system checks into plain English, clear scores, and safe one-click fixes.",
+    "Outside the terminal: I'm a gamer, a coder, a LARPer, and endlessly curious about even the things that are absolutely not worth knowing.",
+    "Everything I ship is open source, dependency-light, and designed for actual humans on actual machines."
+  ],
+  stats: [
+    { value: "2", label: "Shipped projects" },
+    { value: "100%", label: "Plain English" },
+    { value: "0", label: "Runtime deps" },
+    { value: "18", label: "Years young" },
+    { value: "∞", label: "Rabbit holes" }
+  ],
+  skills: [
+    { name: "Linux & System Hardening", level: 92, tag: "CORE" },
+    { name: "Python CLI Engineering", level: 88, tag: "BUILD" },
+    { name: "Security Auditing & Response", level: 84, tag: "DEFEND" },
+    { name: "Shell, Networking & Firewalls", level: 80, tag: "SYSTEM" },
+    { name: "Docs, UX & Clear Writing", level: 90, tag: "CRAFT" },
+    { name: "Git, CI & GitHub Releases", level: 85, tag: "SHIP" }
+  ],
+  projects: [
+    {
+      id: "guard",
+      name: "Linux Safety Guard",
+      kicker: "FLAGSHIP · OPEN SOURCE",
+      summary: "A friendly Linux security checkup that speaks plain English, scores your system, fixes problems with permission, blocks active attacks, and guides real recovery.",
+      highlights: ["0–100 safety score (A–F)", "Permission-gated auto-fix", "Active attack defense + verify", "Incident response & recovery plan"],
+      tech: ["Python 3", "stdlib only", "iptables/nft", "systemd"],
+      url: "https://github.com/krishnarajyagru27-creator/linux-safety-guard",
+      screenshot: "assets/scan-demo.png",
+      alt: "Linux Safety Guard plain-English scan report"
+    },
+    {
+      id: "genpass",
+      name: "genpass",
+      kicker: "UTILITY · OPEN SOURCE",
+      summary: "A tiny, secure password and passphrase generator using Python's secrets module. No dependencies, no gimmicks — just strong passwords done right.",
+      highlights: ["Cryptographically secure secrets", "Passphrase mode", "Avoid ambiguous characters", "Zero dependencies"],
+      tech: ["Python 3", "secrets", "argparse"],
+      url: "https://github.com/krishnarajyagru27-creator/genpass",
+      screenshot: null,
+      alt: ""
+    }
+  ],
+  logbook: [
+    { date: "2026", title: "Linux Safety Guard v1.0.0", text: "Shipped a full security checkup, auto-fix, active defense and incident response kit with CI, tests, releases and visual docs." },
+    { date: "2026", title: "Plain-English redesign", text: "Rewrote every report so beginners immediately understand the problem and the next step — no jargon walls." },
+    { date: "2026", title: "genpass", text: "Built a secure, dependency-free password & passphrase CLI and published it on GitHub." }
+  ]
+};

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krishna — Linux Security Builder & Open-Source Creator</title>
+<meta name="description" content="Krishna's personal portfolio: Linux security tools, plain-English software, and open-source projects like Linux Safety Guard.">
+<meta property="og:title" content="Krishna — The Signal Room">
+<meta property="og:description" content="Calm, understandable tools that make Linux safer for real people.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="emerald">
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Krishna home">
+    <svg viewBox="0 0 40 40" class="mark" aria-hidden="true">
+      <rect x="2" y="2" width="36" height="36" rx="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M12 9v22M12 20l13-11M15 18l12 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="29" cy="10" r="2" fill="currentColor"/>
+    </svg>
+    <span class="brand-text">KRISHNA<span class="dot">.</span><small>/signal-room</small></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#terminal">console</a>
+    <a href="#work">work</a>
+    <a href="#stack">stack</a>
+    <a href="#log">log</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <button class="theme-btn" id="themeBtn" title="Switch signal color">◈ <span id="themeName">emerald</span></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse"></span> <span id="statusText">BUILDING IN PUBLIC</span> <span class="sep">//</span> <span id="clock">--:--:--</span></div>
+      <h1 class="hero-title" id="heroTitle" aria-label="Krishna"></h1>
+      <p class="hero-role" id="heroRole"></p>
+      <p class="hero-tagline" id="heroTagline"></p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#terminal">enter the console <span>↗</span></a>
+        <a class="btn ghost" id="heroGithub" target="_blank" rel="noopener">github <span>↗</span></a>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="hero-orb" aria-hidden="true">
+      <div class="orb-ring r1"></div><div class="orb-ring r2"></div><div class="orb-ring r3"></div>
+      <div class="orb-core"><span class="orb-glyph">K</span></div>
+      <div class="orb-label top">SIGNAL // 01</div>
+      <div class="orb-label bottom">LINUX · SECURITY · CRAFT</div>
+    </div>
+  </div>
+  <div class="scroll-cue">scroll to explore <span>↓</span></div>
+</section>
+
+<section class="identity" id="about-me" aria-label="About Krishna">
+  <div class="identity-inner reveal">
+    <div class="identity-label">// CURRENTLY</div>
+    <div class="identity-grid" id="identityGrid"></div>
+  </div>
+</section>
+
+<section class="interests-wrap" aria-label="Interests">
+  <div class="interests-inner reveal">
+    <div class="identity-label">// OFF THE CLOCK</div>
+    <div class="interests" id="interests"></div>
+  </div>
+</section>
+
+<section class="section" id="terminal">
+  <div class="section-head">
+    <span class="num">01</span>
+    <h2>The Console</h2>
+    <p>Type a command, or tap one below. This is a real little interactive corner of my site.</p>
+  </div>
+  <div class="terminal" id="terminalBox">
+    <div class="term-bar">
+      <span class="lights"><i></i><i></i><i></i></span>
+      <span class="term-title">krishna@signal-room:~</span>
+      <span class="term-hint">try <code>help</code></span>
+    </div>
+    <div class="term-out" id="termOut" aria-live="polite"></div>
+    <form class="term-input-row" id="termForm" autocomplete="off">
+      <span class="prompt">krishna@signal-room:~$</span>
+      <input id="termInput" type="text" spellcheck="false" aria-label="Terminal command" placeholder="type help and press Enter">
+      <button type="submit" aria-label="Run command">↵</button>
+    </form>
+  </div>
+  <div class="chips" id="chips"></div>
+</section>
+
+<section class="section" id="work">
+  <div class="section-head">
+    <span class="num">02</span>
+    <h2>Selected Work</h2>
+    <p>Things I built because I wanted them to exist — then shared openly.</p>
+  </div>
+  <div class="projects" id="projects"></div>
+  <div class="gallery reveal">
+    <figure><img src="assets/fix-demo.png" alt="Linux Safety Guard fix plan"><figcaption>01 / fix mode — asks before every change</figcaption></figure>
+    <figure><img src="assets/defend-demo.png" alt="Linux Safety Guard active defense"><figcaption>02 / active defense — block, then verify</figcaption></figure>
+  </div>
+</section>
+
+<section class="section" id="stack">
+  <div class="section-head">
+    <span class="num">03</span>
+    <h2>Stack & Craft</h2>
+    <p>What I reach for, and how deeply I care about it.</p>
+  </div>
+  <div class="skills" id="skills"></div>
+  <div class="principles">
+    <div><span>01</span><h3>Simple beats clever</h3><p>If a user can't understand what's wrong, the tool failed.</p></div>
+    <div><span>02</span><h3>Ask before acting</h3><p>Power is fine. Permission first is better.</p></div>
+    <div><span>03</span><h3>Zero bloat</h3><p>Standard library where possible. Open source always.</p></div>
+  </div>
+</section>
+
+<section class="section" id="log">
+  <div class="section-head">
+    <span class="num">04</span>
+    <h2>Logbook</h2>
+    <p>A short trace of what's been shipped.</p>
+  </div>
+  <div class="logbook" id="logbook"></div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="section-head">
+    <span class="num">05</span>
+    <h2>Send a Signal</h2>
+    <p>Have an idea, a question, or a project to build together? I'm around.</p>
+  </div>
+  <div class="contact-card">
+    <div class="contact-main">
+      <div class="contact-label">DIRECT CHANNEL</div>
+      <a class="contact-email" id="contactEmail" href="#"></a>
+      <div class="contact-links">
+        <button class="btn primary" id="copyEmail">copy email <span>⧉</span></button>
+        <a class="btn ghost" id="contactGithub" target="_blank" rel="noopener">github profile <span>↗</span></a>
+        <a class="btn ghost" id="contactMail">open mail app <span>↗</span></a>
+      </div>
+      <p class="copy-toast" id="copyToast" aria-live="polite"></p>
+    </div>
+    <div class="contact-ascii" aria-hidden="true">
+<pre>
+   ╔══════════════════════╗
+   ║   SIGNAL IS OPEN     ║
+   ║   ▸ Linux            ║
+   ║   ▸ Open Source      ║
+   ║   ▸ Security         ║
+   ╚══════════════════════╝
+</pre>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> KRISHNA · BUILT BY HAND, NO TEMPLATES</span>
+  <span class="footer-right"><a href="#top">back to top ↑</a> · <span id="footerStatus">all signals nominal</span></span>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
