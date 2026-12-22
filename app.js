@@ -69,6 +69,7 @@
       L('Available commands:','accent');
       ['help       show this list','about       who I am','projects    my shipped work','skills      what I build with',
        'whoami      quick identity','interests   gamer · coder · larper · curiosity',
+       'ironman     what I am watching right now',
        'neofetch    system-style card','scan        run a playful "signal scan"',
        'contact     how to reach me','theme       cycle signal color','open guard  open Linux Safety Guard',
        'open genpass open genpass','clear       clear the console'].forEach(x=>L('  '+x,'muted'));
@@ -78,6 +79,7 @@
       L(`${C.name}, ${C.age} · ${C.college} · ${C.course} · ${C.distro}`,'accent');
       L(C.vibe,'muted');
       L(C.studyMood,'muted');
+      L('Currently: '+C.nowWatching,'accent');
     } else if(c==='projects'||c==='ls'){
       L('PROJECTS/','accent');
       C.projects.forEach(p=>L(`  ▸ ${p.name} — ${p.kicker}  →  ${p.url}`));
@@ -97,6 +99,7 @@
       L('   ║  Vibe: Gamer · Coder · LARPer      ║');
       L('   ║  Theory / assignments / deadlines:   ║');
       L('   ║  nope · learn by building            ║');
+      L('   ║  Now: watching Iron Man             ║');
       L('   ║  Curious about everything (even    ║');
       L('   ║  the stuff that is not worth it)   ║');
       L('   ║  Status: '+C.status.padEnd(25,' ')+'║');
@@ -114,6 +117,9 @@
     } else if(c==='interests'||c==='vibe'||c==='larper'||c==='gamer'){
       L('OFF THE CLOCK:','accent');
       C.interests.forEach(i=>L(`  ${i.icon}  ${i.name} — ${i.note}`));
+    } else if(c==='ironman'||c==='iron man'||c==='stark'){
+      L('   ▸ ▶ NOW WATCHING: Iron Man','accent');
+      L('   "I am Iron Man." — also the energy behind this build.','muted');
     } else if(c==='contact'||c==='email'){
       L('Direct channel: '+C.email,'accent');
       L('GitHub: '+C.github,'muted');

@@ -12,13 +12,15 @@ window.PORTFOLIO = {
   github: "https://github.com/krishnarajyagru27-creator",
   status: "BUILDING IN PUBLIC",
   vibe: "Gamer · Coder · LARPer · Curious about everything (even the useless stuff) · would rather build than read notes",
+  nowWatching: "Iron Man (just started it — yes, during the build)",
   studyMood: "No reading, no theory, no assignments, no deadlines — I learn by breaking, building & figuring things out",
   interests: [
     { icon: "🎮", name: "Gaming", note: "far too many hours, zero regrets" },
     { icon: "⌨️", name: "Coding", note: "tools I actually want to use" },
     { icon: "⚔️", name: "LARPing", note: "yes, really. ask me about it" },
     { icon: "🔍", name: "Random rabbit holes", note: "curious about literally everything, even what's not worth it" },
-    { icon: "📖", name: "No theory, no assignments", note: "deadlines & textbooks aren't my thing — real projects are" }
+    { icon: "📖", name: "No theory, no assignments", note: "deadlines & textbooks aren't my thing — real projects are" },
+    { icon: "🤖", name: "Right now", note: "just started watching Iron Man" }
   ],
   about: [
     "I'm Krishna, 18 — a First Year BSc IT student at Nowrosjee Wadia College, Pune, and an Arch Linux user.",
