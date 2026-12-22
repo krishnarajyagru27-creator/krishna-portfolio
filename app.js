@@ -29,7 +29,7 @@
     ['Daily driver', C.distro],
     ['Location', 'Pune, India'],
     ['Vibe', 'Gamer · Coder · LARPer'],
-    ['Study style', 'Learn by building, not reading']
+    ['Study style', 'No theory, no deadlines · learn by building']
   ].map(([k,v])=>`<div class="id-item"><small>${k}</small><b>${v}</b></div>`).join('');
 
   $('#stats').innerHTML = C.stats.map(s=>`<div class="stat"><b>${s.value}</b><small>${s.label}</small></div>`).join('');
@@ -95,7 +95,8 @@
       L('   ║  Role: '+C.role.slice(0,26).padEnd(26,' ')+'║');
       L('   ║  Stack: Python · Shell · Security  ║');
       L('   ║  Vibe: Gamer · Coder · LARPer      ║');
-      L('   ║  Study: nope · learn by building    ║');
+      L('   ║  Theory / assignments / deadlines:   ║');
+      L('   ║  nope · learn by building            ║');
       L('   ║  Curious about everything (even    ║');
       L('   ║  the stuff that is not worth it)   ║');
       L('   ║  Status: '+C.status.padEnd(25,' ')+'║');

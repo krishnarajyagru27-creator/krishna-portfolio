@@ -12,17 +12,17 @@ window.PORTFOLIO = {
   github: "https://github.com/krishnarajyagru27-creator",
   status: "BUILDING IN PUBLIC",
   vibe: "Gamer · Coder · LARPer · Curious about everything (even the useless stuff) · would rather build than read notes",
-  studyMood: "Not a big fan of reading or studying — I learn by breaking, building & figuring things out",
+  studyMood: "No reading, no theory, no assignments, no deadlines — I learn by breaking, building & figuring things out",
   interests: [
     { icon: "🎮", name: "Gaming", note: "far too many hours, zero regrets" },
     { icon: "⌨️", name: "Coding", note: "tools I actually want to use" },
     { icon: "⚔️", name: "LARPing", note: "yes, really. ask me about it" },
     { icon: "🔍", name: "Random rabbit holes", note: "curious about literally everything, even what's not worth it" },
-    { icon: "📖", name: "Not reading / studying", note: "give me a terminal over a textbook any day — I learn by building" }
+    { icon: "📖", name: "No theory, no assignments", note: "deadlines & textbooks aren't my thing — real projects are" }
   ],
   about: [
     "I'm Krishna, 18 — a First Year BSc IT student at Nowrosjee Wadia College, Pune, and an Arch Linux user.",
-    "Honestly? I don't like reading or studying much. I learn by doing — breaking things, fixing them, and building tools I actually need.",
+    "Honestly? I don't like reading, theory, assignments or deadlines. Give me a real problem and a terminal — I learn by breaking things, fixing them, and building tools I actually need.",
     "My work turns messy system checks into plain English, clear scores, and safe one-click fixes.",
     "Outside the terminal: I'm a gamer, a coder, a LARPer, and endlessly curious about even the things that are absolutely not worth knowing.",
     "Everything I ship is open source, dependency-light, and designed for actual humans on actual machines."
