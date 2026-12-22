@@ -12,6 +12,7 @@ window.PORTFOLIO = {
   github: "https://github.com/krishnarajyagru27-creator",
   status: "BUILDING IN PUBLIC",
   vibe: "Gamer · Coder · LARPer · Curious about everything (even the useless stuff) · would rather build than read notes",
+  jarvis: "15 attempts to build Jarvis · 3 times it actually worked · more than a few system crashes along the way",
   idol: "Tony Stark — the undisputed GOAT. Genius, builder, sarcasm, arc reactor.",
   nowWatching: "Iron Man (just started it — yes, during the build)",
   studyMood: "No reading, no theory, no assignments, no deadlines — I learn by breaking, building & figuring things out",
@@ -22,12 +23,14 @@ window.PORTFOLIO = {
     { icon: "🔍", name: "Random rabbit holes", note: "curious about literally everything, even what's not worth it" },
     { icon: "📖", name: "No theory, no assignments", note: "deadlines & textbooks aren't my thing — real projects are" },
     { icon: "🤖", name: "Right now", note: "just started watching Iron Man" },
-    { icon: "⚡", name: "The GOAT", note: "Tony Stark — genius, builder, arc reactor, unmatched" }
+    { icon: "⚡", name: "The GOAT", note: "Tony Stark — genius, builder, arc reactor, unmatched" },
+    { icon: "🛠️", name: "Jarvis attempts", note: "15 tries · 3 worked · several system crashes · still building" }
   ],
   about: [
     "I'm Krishna, 18 — a First Year BSc IT student at Nowrosjee Wadia College, Pune, and an Arch Linux user.",
     "Honestly? I don't like reading, theory, assignments or deadlines. Give me a real problem and a terminal — I learn by breaking things, fixing them, and building tools I actually need.",
     "My work turns messy system checks into plain English, clear scores, and safe one-click fixes.",
+    "I've tried building a Jarvis-style assistant 15 times. Three times it worked. A few times my system crashed. I kept going.",
     "Outside the terminal: I'm a gamer, a coder, a LARPer, and endlessly curious about even the things that are absolutely not worth knowing.",
     "Everything I ship is open source, dependency-light, and designed for actual humans on actual machines."
   ],
@@ -71,6 +74,7 @@ window.PORTFOLIO = {
     }
   ],
   logbook: [
+    { date: "ONGOING", title: "Jarvis: 15 attempts, 3 wins", text: "Built a Jarvis-style voice assistant from scratch 15 times. Three versions actually passed — and a few crashed the whole system. Still my favorite project to keep breaking and rebuilding." },
     { date: "2026", title: "Linux Safety Guard v1.0.0", text: "Shipped a full security checkup, auto-fix, active defense and incident response kit with CI, tests, releases and visual docs." },
     { date: "2026", title: "Plain-English redesign", text: "Rewrote every report so beginners immediately understand the problem and the next step — no jargon walls." },
     { date: "2026", title: "genpass", text: "Built a secure, dependency-free password & passphrase CLI and published it on GitHub." }

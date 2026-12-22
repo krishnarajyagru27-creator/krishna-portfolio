@@ -70,6 +70,7 @@
       ['help       show this list','about       who I am','projects    my shipped work','skills      what I build with',
        'whoami      quick identity','interests   gamer · coder · larper · curiosity',
        'ironman     what I am watching right now',
+       'jarvis      my 15-attempt assistant saga',
        'neofetch    system-style card','scan        run a playful "signal scan"',
        'contact     how to reach me','theme       cycle signal color','open guard  open Linux Safety Guard',
        'open genpass open genpass','clear       clear the console'].forEach(x=>L('  '+x,'muted'));
@@ -97,6 +98,7 @@
       L('   ║  Role: '+C.role.slice(0,26).padEnd(26,' ')+'║');
       L('   ║  Stack: Python · Shell · Security  ║');
       L('   ║  Vibe: Gamer · Coder · LARPer      ║');
+      L('   ║  Jarvis: 15 tries · 3 wins · crashes ║');
       L('   ║  Theory / assignments / deadlines:   ║');
       L('   ║  nope · learn by building            ║');
       L('   ║  Now: watching Iron Man             ║');
@@ -122,6 +124,11 @@
       L('   ▸ ⚡ THE GOAT: Tony Stark','accent');
       L('   '+C.idol,'muted');
       L('   "I am Iron Man." — also the energy behind this build.','muted');
+    } else if(c==='jarvis'||c==='assistant'){
+      L('   ▸ JARVIS BUILD LOG','accent');
+      L('   '+C.jarvis);
+      L('   Every crash taught me something the tutorials never did.','muted');
+      L('   Status: still building. J.A.R.V.I.S. is not done until he sasses back.','accent');
     } else if(c==='contact'||c==='email'){
       L('Direct channel: '+C.email,'accent');
       L('GitHub: '+C.github,'muted');
