@@ -12,7 +12,7 @@ window.PORTFOLIO = {
   github: "https://github.com/krishnarajyagru27-creator",
   status: "BUILDING IN PUBLIC",
   vibe: "Gamer · Coder · LARPer · Curious about everything (even the useless stuff) · would rather build than read notes",
-  jarvis: "15 attempts to build Jarvis · 3 times it actually worked · more than a few system crashes along the way",
+  jarvis: "15 attempts to build Jarvis · 3 times it actually worked · more than a few system crashes · currently stuck because I refuse to ship a cheap version — I want a genuinely good system",
   idol: "Tony Stark — the undisputed GOAT. Genius, builder, sarcasm, arc reactor.",
   nowWatching: "Iron Man (just started it — yes, during the build)",
   studyMood: "No reading, no theory, no assignments, no deadlines — I learn by breaking, building & figuring things out",
@@ -74,7 +74,7 @@ window.PORTFOLIO = {
     }
   ],
   logbook: [
-    { date: "ONGOING", title: "Jarvis: 15 attempts, 3 wins", text: "Built a Jarvis-style voice assistant from scratch 15 times. Three versions actually passed — and a few crashed the whole system. Still my favorite project to keep breaking and rebuilding." },
+    { date: "ONGOING", title: "Jarvis: 15 attempts, 3 wins", text: "Built a Jarvis-style voice assistant from scratch 15 times. Three versions actually passed — and a few crashed the whole system. Right now I'm stuck on purpose: I won't ship a cheap demo. I want a genuinely good system." },
     { date: "2026", title: "Linux Safety Guard v1.0.0", text: "Shipped a full security checkup, auto-fix, active defense and incident response kit with CI, tests, releases and visual docs." },
     { date: "2026", title: "Plain-English redesign", text: "Rewrote every report so beginners immediately understand the problem and the next step — no jargon walls." },
     { date: "2026", title: "genpass", text: "Built a secure, dependency-free password & passphrase CLI and published it on GitHub." }

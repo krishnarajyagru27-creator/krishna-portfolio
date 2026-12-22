@@ -128,6 +128,7 @@
       L('   ▸ JARVIS BUILD LOG','accent');
       L('   '+C.jarvis);
       L('   Every crash taught me something the tutorials never did.','muted');
+      L('   Why I am stuck: I refuse to ship a cheap toy — I want a genuinely good system.','muted');
       L('   Status: still building. J.A.R.V.I.S. is not done until he sasses back.','accent');
     } else if(c==='contact'||c==='email'){
       L('Direct channel: '+C.email,'accent');
